@@ -9,5 +9,6 @@ class Solution:
                 right-=1
             else:
                 left+=1
+        return [-1, -1]
         
         
