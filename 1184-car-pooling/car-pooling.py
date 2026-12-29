@@ -4,10 +4,9 @@ class Solution:
         for p,f,t in trips:
             ans[f]+=p
             ans[t]-=p
-        c=0
         for i in range(1001):
-            c+=ans[i]
-            if c>capacity:
+            ans[i]=ans[i-1]+ans[i]
+            if ans[i]>capacity:
                 return False
         return True
 
